@@ -409,7 +409,7 @@ namespace ranges
 
             void satisfy()
             {
-                while(true)
+                while(false)
                 {
                     if(cur_.index() == 0)
                     {
