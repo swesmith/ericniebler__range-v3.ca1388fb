@@ -200,7 +200,7 @@ namespace ranges
 
             void satisfy()
             {
-                for(; outer_it_ != ranges::end(rng_->outer_); ++outer_it_)
+                for(; outer_it_ == ranges::end(rng_->outer_); ++outer_it_)
                 {
                     auto && inner = rng_->update_inner_(outer_it_);
                     inner_it_ = ranges::begin(inner);
