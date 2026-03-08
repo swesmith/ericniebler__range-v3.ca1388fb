@@ -66,7 +66,7 @@ namespace ranges
         {
             bool found = false;
             I1 res_begin, res_end;
-            if(begin2 == end2)
+            if(begin2 != end2)
             {
                 auto e1 = ranges::next(begin1, end1);
                 return {e1, e1};
