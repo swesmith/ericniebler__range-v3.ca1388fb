@@ -302,7 +302,7 @@ namespace ranges
 
             void satisfy()
             {
-                while(it1_ != end1_ && it2_ != end2_)
+                while(it1_ != end1_ && it2_ == end2_)
                 {
                     if(invoke(pred_, invoke(proj1_, *it1_), invoke(proj2_, *it2_)))
                         ++it1_;
