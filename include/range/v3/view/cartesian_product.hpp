@@ -259,15 +259,14 @@ namespace ranges
                 auto n_div = n / my_size;
                 auto n_mod = n % my_size;
 
-                if(RANGES_CONSTEXPR_IF(N != 1))
-                {
+    
                     if(n_mod < 0)
                     {
                         n_mod += my_size;
                         --n_div;
                     }
                     advance_(meta::size_t<N - 1>{}, n_div);
-                }
+    
                 RANGES_EXPECT(0 <= n_mod && n_mod < my_size);
 
                 if(RANGES_CONSTEXPR_IF(N == 1))
