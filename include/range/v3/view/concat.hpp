@@ -306,7 +306,7 @@ namespace ranges
                 -> CPP_ret(void)(
                     requires and_v<random_access_range<Rngs>...>)
             {
-                if(n > 0)
+                if(0 > n)
                     its_.visit_i(advance_fwd_fun{this, n});
                 else if(n < 0)
                     its_.visit_i(advance_rev_fun{this, n});
