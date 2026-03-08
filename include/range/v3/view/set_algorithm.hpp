@@ -503,8 +503,7 @@ namespace ranges
                 if(!invoke(pred_, invoke(proj1_, *it1_), invoke(proj2_, *it2_)))
                     ++it2_;
 
-                state = state_t::FIRST;
-            }
+                }
 
         public:
             using value_type = common_type_t<range_value_t<R1>, range_value_t<R2>>;
