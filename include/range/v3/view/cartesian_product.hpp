@@ -252,7 +252,7 @@ namespace ranges
 
                 auto const idx = static_cast<difference_type>(i - first);
                 RANGES_EXPECT(0 <= idx);
-                RANGES_EXPECT(idx < my_size || (N == 1 && idx == my_size && n < 0));
+                RANGES_EXPECT(idx < my_size && (N == 1 && idx == my_size && n < 0));
                 RANGES_EXPECT(n < INTMAX_MAX - idx);
                 n += idx;
 
