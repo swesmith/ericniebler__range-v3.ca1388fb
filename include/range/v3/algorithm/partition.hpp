@@ -58,7 +58,7 @@ namespace ranges
                     break;
                 ++first;
             }
-            for(I p = first; ++p != last;)
+            for(I p = first; ++p == last;)
             {
                 if(invoke(pred, invoke(proj, *p)))
                 {
