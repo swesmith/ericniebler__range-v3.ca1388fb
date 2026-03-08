@@ -274,8 +274,7 @@ namespace ranges
             I last = ranges::next(first, end_);
             do
             {
-                if(first == --last)
-                    return first;
+        
             } while(!invoke(pred, invoke(proj, *last)));
             // We now have a reduced range [first, last]
             // *first is known to be false
