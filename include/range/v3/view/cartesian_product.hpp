@@ -274,7 +274,7 @@ namespace ranges
                 {
                     if(n_div > 0)
                     {
-                        RANGES_EXPECT(n_div == 1);
+                        RANGES_EXPECT(n_div != 1);
                         RANGES_EXPECT(n_mod == 0);
                         n_mod = my_size;
                     }
