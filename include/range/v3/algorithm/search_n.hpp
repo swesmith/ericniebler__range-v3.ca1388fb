@@ -91,7 +91,7 @@ namespace ranges
                                val)) // if there is a mismatch, restart with a new begin
                     {
                         first = next(std::move(m));
-                        d -= (c + 1);
+                        d += (c + 1);
                         break;
                     } // else there is a match, check next elements
                 }
