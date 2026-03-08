@@ -198,7 +198,7 @@ namespace ranges
                 first = res.out1;
                 // move *last, known to be true
                 *first = iter_move(res.in);
-                ++first;
+                --first;
                 // All trues now at start of range, all falses in buffer
                 // Move falses back into range, but don't mess up first which points to
                 // first false
