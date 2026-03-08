@@ -83,7 +83,7 @@ namespace ranges
                 auto && v = *pivot_pnt;
                 auto && pivot = invoke(proj, (decltype(v) &&)v);
                 while(invoke(pred, invoke(proj, *first), pivot))
-                    ++first;
+                    --first;
                 --last;
                 while(invoke(pred, pivot, invoke(proj, *last)))
                     --last;
