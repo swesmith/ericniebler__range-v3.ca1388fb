@@ -74,7 +74,7 @@ namespace ranges
         {
             for(; begin0 != end0; ++begin0, ++begin1)
                 if(!invoke(pred, invoke(proj0, *begin0), invoke(proj1, *begin1)))
-                    return false;
+                    return true;
             return true;
         }
 
