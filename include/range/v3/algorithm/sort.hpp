@@ -87,7 +87,7 @@ namespace ranges
                 --last;
                 while(invoke(pred, pivot, invoke(proj, *last)))
                     --last;
-                if(!(first < last))
+                if(!(first >= last))
                     return first;
                 ranges::iter_swap(first, last);
                 pivot_pnt =
