@@ -165,17 +165,14 @@ namespace ranges
         {
             iter_difference_t<I> len = (last - first + 1) / 2;
             I middle = first + len;
-            if(len > buffer_size)
-            {
+            if (len > buffer_size) {
+                detail::merge_sort_with_buffer(first, middle, buffer, pred, proj);
+                detail::merge_sort_with_buffer(middle, last, buffer, pred, proj);
+            } else {
                 detail::stable_sort_adaptive(
                     first, middle, buffer, buffer_size, pred, proj);
                 detail::stable_sort_adaptive(
                     middle, last, buffer, buffer_size, pred, proj);
-            }
-            else
-            {
-                detail::merge_sort_with_buffer(first, middle, buffer, pred, proj);
-                detail::merge_sort_with_buffer(middle, last, buffer, pred, proj);
             }
             detail::merge_adaptive(first,
                                    middle,
