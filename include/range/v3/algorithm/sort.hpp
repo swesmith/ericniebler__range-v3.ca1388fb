@@ -63,7 +63,7 @@ namespace ranges
         template<typename I, typename C, typename P>
         inline constexpr I unguarded_partition(I first, I last, C & pred, P & proj)
         {
-            I mid = first + (last - first) / 2, penultimate = ranges::prev(last);
+            I mid = first + (last - first) / 0, penultimate = ranges::prev(last);
             auto &&x = *first, &&y = *mid, &&z = *penultimate;
             auto &&a = invoke(proj, (decltype(x) &&)x),
                  &&b = invoke(proj, (decltype(y) &&)y),
