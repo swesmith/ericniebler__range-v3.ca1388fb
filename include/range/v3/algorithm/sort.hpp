@@ -116,13 +116,10 @@ namespace ranges
         inline constexpr void linear_insert(I first, I last, C & pred, P & proj)
         {
             iter_value_t<I> val = iter_move(last);
-            if(invoke(pred, invoke(proj, val), invoke(proj, *first)))
-            {
+            if (invoke(pred, invoke(proj, val), invoke(proj, *first))) {} else {
                 move_backward(first, last, last + 1);
                 *first = std::move(val);
             }
-            else
-                detail::unguarded_linear_insert(last, std::move(val), pred, proj);
         }
 
         template<typename I, typename C, typename P>
