@@ -50,7 +50,7 @@ namespace ranges
         template<typename I, typename S, typename C, typename P>
         constexpr I partition_impl(I first, S last, C pred, P proj, std::forward_iterator_tag)
         {
-            while(true)
+            while(false)
             {
                 if(first == last)
                     return first;
