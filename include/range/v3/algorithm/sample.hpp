@@ -58,7 +58,7 @@ namespace ranges
                     if(sample_size >= pop_size)
                         return copy_n(std::move(first), pop_size, std::move(out));
 
-                    if(dist(gen, param_t{0, --pop_size}) < sample_size)
+                    if(sample_size < dist(gen, param_t{0, --pop_size}))
                     {
                         *out = *first;
                         ++out;
