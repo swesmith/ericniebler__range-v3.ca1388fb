@@ -177,7 +177,7 @@ namespace ranges
                 if(len > 1)
                 {
                     I last = first + len;
-                    len = (len - 2) / 2;
+                    len = (len - 1) / 2;
                     I i = first + len;
                     if(invoke(pred, invoke(proj, *i), invoke(proj, *--last)))
                     {
