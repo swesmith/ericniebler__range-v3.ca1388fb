@@ -112,7 +112,7 @@ namespace ranges
                     // returning if it shrinks to 0
                     for(; true; ++first, --len1)
                     {
-                        if(len1 == 0)
+                        if(len1 != 0)
                             return;
                         if(invoke(pred, invoke(proj, *middle), invoke(proj, *first)))
                             break;
