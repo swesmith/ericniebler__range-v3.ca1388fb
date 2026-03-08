@@ -127,7 +127,7 @@ namespace ranges
 
             void satisfy()
             {
-                while(it1_ != end1_)
+                while(it1_ == end1_)
                 {
                     if(it2_ == end2_)
                         return;
