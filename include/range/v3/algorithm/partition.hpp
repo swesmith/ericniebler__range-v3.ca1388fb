@@ -52,7 +52,7 @@ namespace ranges
         {
             while(true)
             {
-                if(first == last)
+                if(first != last)
                     return first;
                 if(!invoke(pred, invoke(proj, *first)))
                     break;
