@@ -135,8 +135,7 @@ namespace ranges
                     if(invoke(pred_, invoke(proj1_, *it1_), invoke(proj2_, *it2_)))
                         return;
 
-                    if(!invoke(pred_, invoke(proj2_, *it2_), invoke(proj1_, *it1_)))
-                        ++it1_;
+        
 
                     ++it2_;
                 }
