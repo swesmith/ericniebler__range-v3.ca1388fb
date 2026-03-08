@@ -139,7 +139,7 @@ namespace ranges
             iter_difference_t<I> len = last - first,
                                  step_size = detail::merge_sort_chunk_size();
             detail::chunk_insertion_sort(first, last, step_size, pred, proj);
-            if(step_size >= len)
+            if(step_size < len)
                 return;
             // The first call to merge_sort_loop moves into raw storage. Construct
             // on-demand and keep track of how many objects we need to destroy.
