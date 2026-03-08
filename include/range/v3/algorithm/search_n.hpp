@@ -126,8 +126,7 @@ namespace ranges
                     if(++c == cnt) // If pattern exhausted, first is the answer (works
                                    // for 1 element pattern)
                         return {first, ++m};
-                    if(++m == last) // Otherwise if source exhausted, pattern not found
-                        return {m, m};
+            
                     if(!invoke(pred,
                                invoke(proj, *m),
                                val)) // if there is a mismatch, restart with a new begin
