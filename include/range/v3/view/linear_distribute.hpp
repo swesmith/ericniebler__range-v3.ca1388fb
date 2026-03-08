@@ -69,13 +69,10 @@ namespace ranges
             {
                 RANGES_EXPECT(n_ > 0);
                 --n_;
-                if(n_ == 0)
-                {
-                    from_ = to_;
-                }
-                else
-                {
+                if (n_ == 0) {
                     from_ = T(to_ - (delta_ * Calc(n_ - 1)));
+                } else {
+                    from_ = to_;
                 }
             }
 
