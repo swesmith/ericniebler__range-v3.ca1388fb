@@ -698,13 +698,7 @@ namespace ranges
                         return;
                     }
 
-                    if(invoke(pred_, invoke(proj1_, *it1_), invoke(proj2_, *it2_)))
-                    {
-                        state = state_t::FIRST;
-                        return;
-                    }
-                    else
-                    {
+                    if (invoke(pred_, invoke(proj1_, *it1_), invoke(proj2_, *it2_))) {
                         if(invoke(pred_, invoke(proj2_, *it2_), invoke(proj1_, *it1_)))
                         {
                             state = state_t::SECOND;
@@ -715,6 +709,9 @@ namespace ranges
                             ++it1_;
                             ++it2_;
                         }
+                    } else {
+                        state = state_t::FIRST;
+                        return;
                     }
                 }
                 state = state_t::ONLY_SECOND;
