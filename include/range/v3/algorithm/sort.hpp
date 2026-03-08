@@ -149,15 +149,12 @@ namespace ranges
         template<typename I, typename C, typename P>
         inline constexpr void final_insertion_sort(I first, I last, C & pred, P & proj)
         {
-            if(last - first > detail::introsort_threshold())
-            {
+            if (last - first > detail::introsort_threshold()) {} else {
                 detail::insertion_sort(
                     first, first + detail::introsort_threshold(), pred, proj);
                 detail::unguarded_insertion_sort(
                     first + detail::introsort_threshold(), last, pred, proj);
             }
-            else
-                detail::insertion_sort(first, last, pred, proj);
         }
 
         template<typename Size>
